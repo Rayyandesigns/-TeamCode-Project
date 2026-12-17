@@ -1,3 +1,64 @@
 body{
-    background-color: rgb(24, 15, 72);
+    background-image: url(https://img.magnific.com/free-photo/top-view-bowl-with-lentils-variety-condiments_1220-423.jpg?semt=ais_hybrid&w=740&q=80);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: aliceblue;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+h1{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(119, 189, 255);
+    text-decoration-line: underline
+}
+h2{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(15, 73, 231);
+    text-decoration-line: underline
+}
+h3{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(46, 95, 128);
+    font-style: italic;
+    text-decoration-line: underline
+}
+p{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+table , th , td{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+    border-collapse: collapse;
+    border: 2px solid black;
+}
+th{
+    background-color: black;
+}
+td{
+    background-color: cornflowerblue;
+}
+#services{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+form{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+input{
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+}
+input::placeholder{
+    font-family: Arial, Helvetica, sans-serif;
+}
+textarea{
+    background-color: black;
+    color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+textarea::placeholder{
+    font-family: Arial, Helvetica, sans-serif;
+}
+b{
+    text-decoration-line: underline;
 }
